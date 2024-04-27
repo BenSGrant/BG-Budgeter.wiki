@@ -2,4 +2,4 @@
 
 ## Contents
 
-[Screenshots](Screenshots.md)
+[Screenshots](Screenshots)
