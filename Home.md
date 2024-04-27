@@ -1,0 +1,3 @@
+# BG-Budgeter Wiki
+
+## Contents
